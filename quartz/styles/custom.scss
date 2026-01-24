@@ -3,6 +3,7 @@
 // Hide specific callouts on the web
 .callout[data-callout="next"],
 .callout[data-callout="internal"],
-.callout[data-callout="obsidian-only"] {
-  display: none !important;
+.callout[data-callout="obsidian-only"],
+.callout[data-callout="check"] {
+    display: none !important;
 }
