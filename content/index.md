@@ -21,13 +21,13 @@ My goal is to maintain a high standard of documentation that reflects:
 
 ## 📂 Explore the Vault
 
-### 🏁 [Solved Machines](./Solved_Machines)
+### 🏁 [Solved Machines](./Pentest-Labs-Vault/Solved_Machines)
 A comprehensive collection of walk-throughs and write-ups for various platforms:
 - **Hack The Box (HTB)**: Detailed methodologies for Linux and Windows targets.
 - **TryHackMe (THM)**: Path-based learning and lab completions.
 - **VulnHub & Proving Grounds**: Offensive security practice notes.
 
-### 📚 [Knowledge Base](./Knowledge_Base)
+### 📚 [Knowledge Base](./Pentest-Labs-Vault/Knowledge_Base)
 Practical guides and reference material for daily security work:
 - **Setup Tools**: Custom automation scripts and environment configurations.
 - **Tool Usage**: Cheat sheets and advanced techniques for standard industry tools (Nmap, Metasploit, Burp Suite, etc.).
