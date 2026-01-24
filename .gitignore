@@ -1,11 +1,22 @@
-.DS_Store
-.gitignore
+# Quartz
 node_modules
 public
-prof
-tsconfig.tsbuildinfo
-.obsidian
 .quartz-cache
-private/
 .replit
 replit.nix
+prof
+tsconfig.tsbuildinfo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Obsidian
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache/
+# Keep other obsidian settings for syncing if desired
+# .obsidian/
+
+# Sync conflicts
+*.sync-conflict-*
