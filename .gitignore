@@ -1,5 +1,11 @@
-.obsidian/workspace.json
-.obsidian/workspace-mobile.json
-.obsidian/cache/
 .DS_Store
-*.sync-conflict-*
+.gitignore
+node_modules
+public
+prof
+tsconfig.tsbuildinfo
+.obsidian
+.quartz-cache
+private/
+.replit
+replit.nix
