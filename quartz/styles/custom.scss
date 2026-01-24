@@ -1,3 +1,8 @@
 @use "./base.scss";
 
-// put your custom CSS here!
+// Hide specific callouts on the web
+.callout[data-callout="next"],
+.callout[data-callout="internal"],
+.callout[data-callout="obsidian-only"] {
+  display: none !important;
+}
