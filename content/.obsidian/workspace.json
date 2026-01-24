@@ -1,0 +1,247 @@
+{
+  "main": {
+    "id": "fa56d37a01366ed8",
+    "type": "split",
+    "children": [
+      {
+        "id": "ec69bbe9432a575c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a64b3c8cf3be0686",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "content/Pentest-Labs-Vault/Solved_Machines/HackTheBox/Solved_Machines.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Solved_Machines"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "c1261ff3ab2f65ff",
+    "type": "split",
+    "children": [
+      {
+        "id": "216fb4f1a6a58432",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "02b7979f75b47d97",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "c182ce8ae766750f",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "e76006e7634656fd",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "94585f905bfc9162",
+    "type": "split",
+    "children": [
+      {
+        "id": "9c03d6242065f5f4",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "471eaaafc116e67c",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Pentest-Labs-Vault/Solved_Machines/HackTheBox/Solved_Machines.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Solved_Machines"
+            }
+          },
+          {
+            "id": "43fe329ed01069e0",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Pentest-Labs-Vault/Solved_Machines/HackTheBox/Solved_Machines.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Solved_Machines"
+            }
+          },
+          {
+            "id": "66c2a961bdc48f5d",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "9630114106fe2acc",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "7358f7bc87378ede",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Pentest-Labs-Vault/Solved_Machines/HackTheBox/Solved_Machines.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Solved_Machines"
+            }
+          },
+          {
+            "id": "1c591b584e0ccdde",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          }
+        ],
+        "currentTab": 5
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "templater-obsidian:Templater": false,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "a64b3c8cf3be0686",
+  "lastOpenFiles": [
+    "content/Pentest-Labs-Vault/Solved_Machines/HackTheBox/Tier 0 - Foundations/01 Meow/03_Initial_Access.md",
+    "content/Pentest-Labs-Vault/Solved_Machines/HackTheBox/Tier 0 - Foundations/01 Meow/02_Enumeration.md",
+    "content/Pentest-Labs-Vault/Solved_Machines/HackTheBox/Tier 0 - Foundations/01 Meow/01_Recon.md",
+    "content/Pentest-Labs-Vault/Solved_Machines/HackTheBox/Tier 0 - Foundations/01 Meow/00_Overview.md",
+    "content/Pentest-Labs-Vault/Solved_Machines/HackTheBox/Solved_Machines.md",
+    "content/Solved_Machines/HackTheBox/Tier 0 - Foundations/01 Meow/01_Recon.md",
+    "content/Pentest-Labs-Vault/Solved_Machines/HackTheBox/Tier 1 - Fundamental Exploitation/04 Three/evidence/screenshots/AMS CLI/aws_download.png",
+    "content/Pentest-Labs-Vault/Solved_Machines/HackTheBox/Tier 1 - Fundamental Exploitation/04 Three/evidence/screenshots/AMS CLI/aws_version_check.png",
+    "content/Pentest-Labs-Vault/Solved_Machines/HackTheBox/Tier 1 - Fundamental Exploitation/04 Three/evidence/screenshots/AMS CLI/aws_zip_check.png",
+    "content/Pentest-Labs-Vault/Solved_Machines/HackTheBox/Tier 1 - Fundamental Exploitation/04 Three/evidence/screenshots/AMS CLI/aws_install_dir.png",
+    "content/Pentest-Labs-Vault/Solved_Machines/HackTheBox/Tier 1 - Fundamental Exploitation/04 Three/evidence/screenshots/AMS CLI/aws_unzip.png",
+    "content/Pentest-Labs-Vault/Solved_Machines/HackTheBox/Tier 1 - Fundamental Exploitation/04 Three/evidence/screenshots/AMS CLI/aws_configure.png",
+    "content/Pentest-Labs-Vault/Solved_Machines/HackTheBox/Tier 1 - Fundamental Exploitation/04 Three/evidence/screenshots/AMS CLI/aws_install_command.png",
+    "content/Pentest-Labs-Vault/Solved_Machines/HackTheBox/Tier 1 - Fundamental Exploitation/04 Three/evidence/screenshots/webshell_rce_test.png",
+    "content/Pentest-Labs-Vault/Solved_Machines/HackTheBox/Tier 1 - Fundamental Exploitation/04 Three/evidence/screenshots/webshell_creation.png",
+    "content/Pentest-Labs-Vault/Solved_Machines/HackTheBox/Tier 1 - Fundamental Exploitation/04 Three/evidence/screenshots/web_contact_email.png",
+    "content/Pentest-Labs-Vault/Solved_Machines/HackTheBox/Tier 1 - Fundamental Exploitation/04 Three/evidence/screenshots/AMS CLI",
+    "content/Pentest-Labs-Vault/Solved_Machines/HackTheBox/Tier 1 - Fundamental Exploitation/04 Three/evidence/screenshots",
+    "content/Pentest-Labs-Vault/Solved_Machines/HackTheBox/Tier 1 - Fundamental Exploitation/03 Sequel/evidence/screenshots",
+    "content/Pentest-Labs-Vault/Solved_Machines/HackTheBox/Tier 1 - Fundamental Exploitation/02 Crocodile/evidence/screenshots",
+    "content/Pentest-Labs-Vault/Solved_Machines/HackTheBox/Tier 1 - Fundamental Exploitation/01 Appointment/evidence/screenshots",
+    "content/Pentest-Labs-Vault/Solved_Machines/HackTheBox/Tier 0 - Foundations/04 Redeemer/evidence/screenshots",
+    "content/Pentest-Labs-Vault/Solved_Machines/HackTheBox/Tier 0 - Foundations/03 Dancing/evidence/screenshots",
+    "content/Pentest-Labs-Vault/Solved_Machines/HackTheBox/Tier 0 - Foundations/02 Fawn/evidence/screenshots",
+    "content/Pentest-Labs-Vault/Solved_Machines/HackTheBox/Tier 0 - Foundations/01 Meow/evidence/screenshots",
+    "content/Pentest-Labs-Vault/Solved_Machines/HackTheBox/Tier 1 - Fundamental Exploitation/04 Three/evidence",
+    "content/Pentest-Labs-Vault/Solved_Machines/HackTheBox/Tier 1 - Fundamental Exploitation/04 Three/Checklist.md",
+    "content/Pentest-Labs-Vault/Solved_Machines/HackTheBox/Tier 1 - Fundamental Exploitation/04 Three/07_Lessons_Learned.md",
+    "content/Pentest-Labs-Vault/Solved_Machines/HackTheBox/Tier 1 - Fundamental Exploitation/04 Three/06_Flags_or_Completion.md",
+    "content/Pentest-Labs-Vault/Solved_Machines/HackTheBox/Tier 1 - Fundamental Exploitation/04 Three/05_Post_Exploitation.md",
+    "content/Pentest-Labs-Vault/Solved_Machines/HackTheBox/Tier 1 - Fundamental Exploitation/04 Three/04_Privilege_Escalation.md",
+    "content/Pentest-Labs-Vault/Solved_Machines/HackTheBox/Tier 1 - Fundamental Exploitation/04 Three/03_Initial_Access.md",
+    "content/Pentest-Labs-Vault/Solved_Machines/HackTheBox/Tier 1 - Fundamental Exploitation/04 Three/02_Enumeration.md",
+    "content/Pentest-Labs-Vault/Solved_Machines/HackTheBox/Tier 1 - Fundamental Exploitation/04 Three/01_Recon.md",
+    "content/Pentest-Labs-Vault/Solved_Machines/HackTheBox/Tier 1 - Fundamental Exploitation/04 Three/00_Overview.md",
+    "content/Pentest-Labs-Vault/Solved_Machines/HackTheBox/Tier 1 - Fundamental Exploitation/03 Sequel/Checklist.md",
+    "content/Pentest-Labs-Vault/Solved_Machines/HackTheBox/Tier 1 - Fundamental Exploitation/03 Sequel/07_Lessons_Learned.md",
+    "content/Pentest-Labs-Vault/Solved_Machines/HackTheBox/Tier 1 - Fundamental Exploitation/03 Sequel/06_Flags_or_Completion.md",
+    "content/Pentest-Labs-Vault/Solved_Machines/HackTheBox/Tier 1 - Fundamental Exploitation/03 Sequel/05_Post_Exploitation.md",
+    "content/Pentest-Labs-Vault/Solved_Machines/HackTheBox/Tier 1 - Fundamental Exploitation/03 Sequel/04_Privilege_Escalation.md",
+    "content/Pentest-Labs-Vault/Solved_Machines/HackTheBox/Tier 1 - Fundamental Exploitation/03 Sequel/03_Initial_Access.md",
+    "content/Pentest-Labs-Vault/Solved_Machines/HackTheBox/Tier 1 - Fundamental Exploitation/03 Sequel/02_Enumeration.md",
+    "content/Pentest-Labs-Vault/Solved_Machines/HackTheBox/Tier 1 - Fundamental Exploitation/03 Sequel/01_Recon.md",
+    "content/Pentest-Labs-Vault/Solved_Machines/HackTheBox/Tier 1 - Fundamental Exploitation/03 Sequel/00_Overview.md",
+    "content/Pentest-Labs-Vault/Solved_Machines/HackTheBox/Tier 1 - Fundamental Exploitation/02 Crocodile/Checklist.md",
+    "content/Pentest-Labs-Vault/Solved_Machines/HackTheBox/Tier 1 - Fundamental Exploitation/02 Crocodile/07_Lessons_Learned.md"
+  ]
+}
