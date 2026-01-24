@@ -1,0 +1,23 @@
+{
+    "template_folder": "Pentest-Labs-Vault/10_Templates",
+    "template_hotkeys": [
+        {
+            "template_file": "Pentest-Labs-Vault/10_Templates/New_Machine_Automation.md",
+            "hotkey": {
+                "modifiers": [
+                    "Alt"
+                ],
+                "key": "E"
+            }
+        }
+    ],
+    "folder_templates": [],
+    "startup_templates": [],
+    "enable_active_file_trigger": false,
+    "active_file_trigger_delay": 200,
+    "enable_system_commands": false,
+    "shell_binary": "",
+    "enable_editor_menu": true,
+    "enable_script_editor": false,
+    "template_directory": "Pentest-Labs-Vault/10_Templates"
+}
