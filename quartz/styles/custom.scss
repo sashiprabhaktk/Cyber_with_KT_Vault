@@ -1,9 +1,10 @@
 @use "./base.scss";
 
-// Hide specific callouts on the web
+// Hide specific callouts on the web (Obsidian-only content)
+.callout[data-callout="abstract"],
+.callout[data-callout="success"],
 .callout[data-callout="next"],
 .callout[data-callout="internal"],
-.callout[data-callout="obsidian-only"],
-.callout[data-callout="check"] {
+.callout[data-callout="obsidian-only"] {
     display: none !important;
 }
