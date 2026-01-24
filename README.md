@@ -9,11 +9,13 @@ Welcome to my personal **Cybersecurity Knowledge Vault**. This repository is a c
 ---
 
 ## 🎯 Purpose & Goals
-This vault is designed to be a living document for recruiters, collaborators, and the infosec community. My goal is to demonstrate:
-- **Technical Proficiency**: Documented proof of solving complex machines on platforms like HTB and THM.
-- **Methodology**: A structured approach to reconnaissance, exploitation, and post-exploitation.
-- **Tool Mastery**: Deep dives into tool configurations and usage scripts.
-- **Knowledge Sharing**: Detailed write-ups and guides to help others in the field.
+This vault serves as a comprehensive **research journal** and **knowledge repository** for my continuous journey in cybersecurity. It is structured to provide a transparent view of my technical evolution, methodology, and commitment to the infosec community.
+
+My goal is to maintain a high standard of documentation that reflects:
+- **Technical Growth**: A chronological record of solving complex security challenges and labs.
+- **Methodological Consistency**: Documenting a structured and repeatable approach to reconnaissance, exploitation, and post-exploitation.
+- **Continuous Learning**: Deep dives into emerging security tools, custom automation, and evolving threat landscapes.
+- **Open Knowledge Sharing**: Contributing back to the community through clear, detailed, and actionable write-ups.
 
 ---
 
