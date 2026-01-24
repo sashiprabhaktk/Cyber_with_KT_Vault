@@ -1,8 +1,8 @@
 ---
-title: 🛡️ Cyber_with_KT_Vault
+title: 🛡️ Cyber with KT Vault
 ---
 
-# 🛡️ Welcome to the Cyber_with_KT_Vault
+# 🛡️ Welcome to Cyber with KT Vault
 
 Welcome to my personal **Cybersecurity Knowledge Vault**. This is a living "Digital Garden" documenting my research, labs, and findings in the world of offensive security. (Build Triggered: 2026-01-24)
 
