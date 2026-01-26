@@ -5,9 +5,17 @@
 .callout[data-callout="success"],
 .callout[data-callout="next"],
 .callout[data-callout="internal"],
-.callout[data-callout="obsidian-only"] {
+.callout[data-callout="navigation"],
+.callout[data-callout="obsidian-only"],
+h1#navigation,
+h2#navigation,
+h3#navigation,
+h4#navigation,
+h5#navigation,
+h6#navigation {
     display: none !important;
 }
+
 
 // Difficulty Badges
 .diff-tier {
