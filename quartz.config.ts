@@ -17,7 +17,7 @@ const config: QuartzConfig = {
     },
     locale: "en-US",
     baseUrl: "sashiprabhaktk.github.io/Cyber_with_KT_Vault",
-    ignorePatterns: ["private", "templates", ".obsidian"],
+    ignorePatterns: ["private", "templates", ".obsidian", "**/Templates"],
     defaultDateType: "modified",
     theme: {
       fontOrigin: "googleFonts",
