@@ -3,7 +3,7 @@
 This is my personal Cybersecurity & Pentesting Vault, published using **Quartz 4**.
 
 ## 🚀 Live Site
-Check out the interactive documentation here: <a href="https://sashiprabhaktk.github.io/Cyber_with_KT_Vault/" target="_blank">https://sashiprabhaktk.github.io/Cyber_with_KT_Vault/</a>
+Check out the interactive documentation here: [https://sashiprabhaktk.github.io/Cyber_with_KT_Vault/](https://sashiprabhaktk.github.io/Cyber_with_KT_Vault/)
 
 ## 📂 Repository Structure
 - `content/`: All the Markdown notes (Synced from Obsidian).
@@ -17,5 +17,5 @@ If you want to run this locally:
 3. Run `npx quartz build --serve`.
 
 ## 🤝 Connect
-- <a href="https://linkedin.com/in/sashiprabhaktk" target="_blank">LinkedIn</a>
-- <a href="https://sashiprabhaktk.github.io/Cyber_with_KT/" target="_blank">Portfolio</a>
+- [LinkedIn](https://linkedin.com/in/sashiprabhaktk)
+- [Portfolio](https://sashiprabhaktk.github.io/Cyber_with_KT/)
